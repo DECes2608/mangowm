@@ -1,5 +1,6 @@
 # How it looks?
 
+<img width="1920" height="1200" alt="resim" src="https://github.com/user-attachments/assets/2c8331c6-650f-4054-8e51-50d16dcdfca9" />
 
 # Installation
 
