@@ -6,26 +6,38 @@
     "padding": {
       "top": 2,
       "left": 2
+    },
+    "color": {
+      "1": "#63ccff",
+      "2": "#63c8da"
     }
   },
-
   "display": {
     "key": {
       "width": 15
     },
-    "color": "#666666",
-    "separator": "~>"
+    "color": {
+      "keys": "#96ccff",
+      "title": "#b9c8da"
+    },
+    "separator": "~>",
+    "percent": {
+      "color": {
+        "green": "#d3bfe6",
+        "yellow": "#96ccff",
+        "red": "#ffb4ab"
+      }
+    }
   },
   "modules": [
     "break",
-{
+    {
       "type": "title",
       "format": "{6}",
       "color": {
         "user": "#a855f7"
       }
     },
-
     "separator",
     {
       "type": "os",
